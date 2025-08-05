@@ -1,0 +1,29 @@
+body {
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e); /* Linear gradient from orange to yellow */
+  margin: 0; /* Remove default body margin */
+  font-family: Arial, sans-serif; /* Optional: Set font style */
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  height: 100vh; /* Full height of the viewport */
+  padding: 20px; /* Add some padding around the container */
+}
+
+.dual-container {
+  display: flex;
+  width: 100%; /* Full width */
+  max-width: 1200px; /* Optional: Limit the maximum width for larger screens */
+  border-radius: 8px; /* Rounded corners for a softer look */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.left-pane, .right-pane {
+  flex: 1; /* Equal width for both components */
+  padding: 20px; /* Some padding for aesthetics */
+  box-sizing: border-box; /* Ensure padding doesn't affect width */
+  background-color: #af2222; /* White background for containers for contrast */
+  border-radius: 8px; /* Rounded corners for the container */
+}

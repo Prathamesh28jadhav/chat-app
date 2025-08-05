@@ -1,0 +1,37 @@
+.profile-info {
+    display: flex;
+    align-items: center;
+    position: relative; /* To position child elements relative to this container */
+    padding: 10px;
+    border-bottom: 1px solid #ddd; /* Optional styling */
+  }
+  
+  .header-icons {
+    display: flex; /* Arrange icons horizontally */
+    gap: 15px; /* Space between icons */
+    position: absolute; /* Position relative to the header */
+    top: 50%; /* Vertically center */
+    right: 20px; /* Push to the extreme right */
+    transform: translateY(-50%); /* Adjust for exact centering */
+  }
+  
+  .header-icons i {
+    font-size: 1.5rem; /* Adjust icon size */
+    color: white; /* Set the icon color */
+    cursor: pointer; /* Change cursor to pointer for better UX */
+  }
+  
+  .header-icons i:hover {
+    color: #ddd; /* Optional: Change color on hover for a subtle effect */
+  }
+  
+  .profile-info {
+    display: flex;
+    align-items: center;
+    position: relative; /* Position icons relative to profile-info */
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+  }
+  
+
+  
